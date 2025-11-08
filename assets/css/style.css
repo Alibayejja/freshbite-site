@@ -1,0 +1,125 @@
+body {
+  margin: 0;
+  padding: 0;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between; 
+  align-items: center;
+  background-color: black;
+  padding: 5px 20px;
+}
+
+.logo img {
+  width: 70px;
+}
+
+.list-lien {
+  display: flex;
+  gap: 50px;
+}
+
+.list-lien a {
+  color: rgb(255, 255, 255);
+  text-decoration: none;
+  font-size: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.list-lien a:hover {
+  color: #ff6347; 
+}
+
+/* hero section */
+.hero {
+  width: 100%;
+  overflow: hidden; /* باش الصورة ماتخرجش */
+  position: relative;
+}
+
+.hero-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* باش الصورة تعمر الإطار بلا ما تتقطع */
+  object-position: center;
+  display: block;
+}
+
+.menu-icon {
+  text-align: center;
+  font-size: 60px;
+  margin-top: 40px;
+}
+
+.menu-section {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+  margin-top: 30px;
+}
+
+.menu-item {
+  background: #000000;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  padding: 20px;
+  transition: transform 0.3s ease;
+}
+
+.menu-item:hover {
+  transform: translateY(-5px);
+}
+
+.menu-item img {
+  width: 100%;
+  height: 220px;
+  object-fit: contain;
+  border-radius: 10px;
+}
+
+.menu-item h3 {
+  margin-top: 15px;
+  font-size: 22px;
+}
+
+.menu-item p {
+  color: #555;
+  font-size: 15px;
+}
+
+.price {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+  color: #ff6347;
+  font-size: 18px;
+}
+
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  padding: 20px;
+  text-align: center;
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.gallery-item p {
+  margin-top: 10px;
+  font-size: 16px;
+  font-weight: 500;
+}
+
